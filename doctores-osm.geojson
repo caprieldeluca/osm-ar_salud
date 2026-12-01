@@ -12766,6 +12766,56 @@
 },
 {
   "type": "Feature",
+  "id": "way/1586057309",
+  "properties": {
+    "addr:milestone": "540",
+    "addr:place": "Chamaicó",
+    "addr:postcode": "L6214",
+    "addr:street": "Ruta Nacional 188",
+    "amenity": "doctors",
+    "building": "public",
+    "emergency": "yes",
+    "healthcare": "doctor",
+    "height": "4",
+    "name": "Centro de Salud Chamaicó",
+    "nohousenumber": "yes",
+    "opening_hours": "Mo-Su 06:00-20:00",
+    "operator": "Zona Sanitaria II - Ministerio de Salud de La Pampa",
+    "operator:type": "public",
+    "roof:height": "1",
+    "roof:shape": "gabled",
+    "id": "way/1586057309"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -64.9220976,
+          -35.086317
+        ],
+        [
+          -64.9221023,
+          -35.0862461
+        ],
+        [
+          -64.9221999,
+          -35.0862503
+        ],
+        [
+          -64.9221954,
+          -35.0863212
+        ],
+        [
+          -64.9220976,
+          -35.086317
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/534125484",
   "properties": {
     "addr:city": "Puerto Iguazú",
@@ -14487,6 +14537,7 @@
     "opening_hours": "Mo-Fr 07:00-20:00",
     "operator": "Municipalidad de Luján",
     "operator:type": "public",
+    "operator:wikidata": "Q54107",
     "phone": "+54 11 4023 0285; +54 2323 49 3295",
     "ref:sisa_codigo": "50064972201467",
     "ref:sisa_tipologia": "ESSIDT",
@@ -14712,6 +14763,25 @@
     "coordinates": [
       -59.0928919,
       -34.5735863
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/2890267110",
+  "properties": {
+    "addr:city": "Antajé",
+    "addr:place": "Antajé",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Puesto Sanitario de Antaje",
+    "id": "node/2890267110"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -64.2531241,
+      -27.624537
     ]
   }
 },
@@ -22985,7 +23055,7 @@
     "addr:city": "Mendoza",
     "addr:housenumber": "445",
     "addr:postcode": "5501",
-    "addr:street": "General Paz",
+    "addr:street": "General José María Paz",
     "amenity": "doctors",
     "healthcare": "doctor",
     "name": "Instituto Privado de Ginecologia y Obstetricia",
