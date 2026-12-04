@@ -53129,6 +53129,120 @@
 },
 {
   "type": "Feature",
+  "id": "way/1385268754",
+  "properties": {
+    "addr:city": "Victoria",
+    "addr:street": "Entre Ríos y Carlos Casares",
+    "amenity": "clinic",
+    "building": "yes",
+    "check_date": "2024-01-07",
+    "description": "Nuevo centro de salud 31, en reemplazo del anterior, ubicado a unas cuadras.\nReemplaza a la estación de bombeo de agua que antes estaba en este lugar.",
+    "healthcare": "clinic",
+    "healthcare:speciality": "general;specialist_pediatrician;obstetrics",
+    "name": "Nuevo Centro de Salud 31",
+    "operator": "Municipio de San Fernando",
+    "source": "https://www.sanfernando.gob.ar/noticias/obras-publicas/juan-andreotti-recorrio-la-ultima-etapa-de-obra-del-nuevo-centro-de-salud-31",
+    "id": "way/1385268754"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -58.5556426,
+          -34.4588798
+        ],
+        [
+          -58.5556022,
+          -34.4588957
+        ],
+        [
+          -58.5556149,
+          -34.4589177
+        ],
+        [
+          -58.5553863,
+          -34.4590076
+        ],
+        [
+          -58.5553763,
+          -34.4589903
+        ],
+        [
+          -58.5553217,
+          -34.4590118
+        ],
+        [
+          -58.5552937,
+          -34.4589635
+        ],
+        [
+          -58.5553205,
+          -34.458953
+        ],
+        [
+          -58.5552836,
+          -34.4588894
+        ],
+        [
+          -58.555529,
+          -34.4587927
+        ],
+        [
+          -58.5555474,
+          -34.4588245
+        ],
+        [
+          -58.5555988,
+          -34.4588042
+        ],
+        [
+          -58.5556426,
+          -34.4588798
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1385268755",
+  "properties": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "id": "way/1385268755"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -58.5556883,
+          -34.4589633
+        ],
+        [
+          -58.5557226,
+          -34.4590202
+        ],
+        [
+          -58.5554148,
+          -34.4591463
+        ],
+        [
+          -58.5553804,
+          -34.4590894
+        ],
+        [
+          -58.5556883,
+          -34.4589633
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "way/1386595708",
   "properties": {
     "amenity": "clinic",
@@ -113305,8 +113419,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -58.9088639,
-      -34.2881066
+      -58.908883,
+      -34.2881229
     ]
   }
 },
@@ -116911,30 +117025,6 @@
     "coordinates": [
       -68.3120817,
       -31.7522324
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/8952180250",
-  "properties": {
-    "addr:city": "Victoria",
-    "addr:street": "Entre Ríos y Carlos Casares",
-    "amenity": "clinic",
-    "check_date": "2024-01-07",
-    "description": "Nuevo centro de salud 31, en reemplazo del anterior, ubicado a unas cuadras.\nReemplaza a la estación de bombeo de agua que antes estaba en este lugar.",
-    "healthcare": "clinic",
-    "healthcare:speciality": "general;specialist_pediatrician;obstetrics",
-    "name": "Nuevo Centro de Salud 31",
-    "operator": "Municipio de San Fernando",
-    "source": "https://www.sanfernando.gob.ar/noticias/obras-publicas/juan-andreotti-recorrio-la-ultima-etapa-de-obra-del-nuevo-centro-de-salud-31",
-    "id": "node/8952180250"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -58.5555061,
-      -34.4588626
     ]
   }
 },
@@ -123946,7 +124036,10 @@
   "type": "Feature",
   "id": "node/12014244656",
   "properties": {
+    "addr:housenumber": "1399",
+    "addr:street": "México",
     "amenity": "clinic",
+    "check_date": "2026-11-30",
     "healthcare": "clinic",
     "name": "Consultorios Médicos OSTV",
     "operator": "Obra Social de Trabajadores Viales & Afines de la República Argentina",
@@ -127101,6 +127194,7 @@
   "id": "node/13360628047",
   "properties": {
     "amenity": "clinic",
+    "healthcare": "clinic",
     "name": "Primeros Auxilios",
     "id": "node/13360628047"
   },
@@ -129051,6 +129145,28 @@
     "coordinates": [
       -58.3968325,
       -34.5915409
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14433804495",
+  "properties": {
+    "addr:city": "Adolfo Gonzales Chaves",
+    "addr:housenumber": "440",
+    "addr:postcode": "7513",
+    "addr:street": "Avenida San Martín",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "SUM Salud",
+    "operator": "Sindicato Unificado de Municipales (SUM) de Adolfo Gonzales Chaves",
+    "id": "node/14433804495"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -60.0945387,
+      -38.0327549
     ]
   }
 }
