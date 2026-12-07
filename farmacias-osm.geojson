@@ -6969,12 +6969,12 @@
     "coordinates": [
       [
         [
-          -58.4230071,
-          -34.6431369
+          -58.422983,
+          -34.6431413
         ],
         [
-          -58.4228966,
-          -34.6432294
+          -58.4228792,
+          -34.6432228
         ],
         [
           -58.4228607,
@@ -6989,12 +6989,12 @@
           -34.6430805
         ],
         [
-          -58.4229312,
-          -34.6430759
+          -58.4229124,
+          -34.6430825
         ],
         [
-          -58.4230071,
-          -34.6431369
+          -58.422983,
+          -34.6431413
         ]
       ]
     ]
@@ -27141,24 +27141,24 @@
     "coordinates": [
       [
         [
-          -59.0273994,
-          -34.0926127
+          -59.0273991,
+          -34.0926113
         ],
         [
-          -59.0274723,
-          -34.0926503
+          -59.0274692,
+          -34.0926508
         ],
         [
-          -59.0273906,
-          -34.092746
+          -59.0273907,
+          -34.0927464
         ],
         [
-          -59.0273215,
-          -34.0927067
+          -59.0273206,
+          -34.0927068
         ],
         [
-          -59.0273994,
-          -34.0926127
+          -59.0273991,
+          -34.0926113
         ]
       ]
     ]
@@ -57026,9 +57026,11 @@
   "id": "node/2167395753",
   "properties": {
     "amenity": "pharmacy",
+    "brand": "Farmatodo",
+    "brand:wikidata": "Q5856092",
     "dispensing": "yes",
     "healthcare": "pharmacy",
-    "name": "La Sate",
+    "name": "Farmatodo",
     "source": "Reconocimiento cartográfico de campo 2016 por KG.",
     "id": "node/2167395753"
   },
@@ -69386,10 +69388,15 @@
     "addr:postcode": "C1428",
     "addr:street": "Congreso",
     "amenity": "pharmacy",
+    "check_date": "2026-12-04",
     "healthcare": "pharmacy",
     "name": "Farmás",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
     "phone": "+54 11 4781-8064",
     "survey:date": "2022-09-05",
+    "wheelchair": "limited",
     "id": "node/2963474414"
   },
   "geometry": {
@@ -75204,6 +75211,7 @@
     "addr:street": "Avenida Tulo Llamosas",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
+    "name": "Farmaser",
     "id": "node/3291005969"
   },
   "geometry": {
@@ -83619,9 +83627,12 @@
   "type": "Feature",
   "id": "node/3767500946",
   "properties": {
+    "addr:housenumber": "14002",
+    "addr:street": "Avenida Rivadavia",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
     "name": "Central Oeste",
+    "opening_hours": "24/7",
     "id": "node/3767500946"
   },
   "geometry": {
@@ -95596,8 +95607,10 @@
     "addr:postcode": "C1428",
     "addr:street": "Manuel Ugarte",
     "amenity": "pharmacy",
+    "check_date": "2026-12-04",
     "healthcare": "pharmacy",
     "name": "Plaza Alberti",
+    "opening_hours": "Mo-Fr 09:00-20:00; Sa 09:00-14:00; Su off",
     "id": "node/4494830562"
   },
   "geometry": {
@@ -97768,25 +97781,6 @@
     "coordinates": [
       -58.4220014,
       -34.644135
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/4589931617",
-  "properties": {
-    "addr:city": "Ciudad Autónoma de Buenos Aires",
-    "addr:country": "AR",
-    "addr:street": "Avenida La Plata",
-    "amenity": "pharmacy",
-    "healthcare": "pharmacy",
-    "id": "node/4589931617"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -58.4213217,
-      -34.6449057
     ]
   }
 },
@@ -105405,10 +105399,12 @@
   "type": "Feature",
   "id": "node/4696097130",
   "properties": {
+    "addr:housenumber": "90",
     "addr:street": "Mariano Moreno",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
     "name": "Farmacia Moreno 90",
+    "opening_hours": "Mo-Su 08:00-00:00",
     "source": "Reconocimiento terrestre por #Kaart 2016",
     "id": "node/4696097130"
   },
@@ -106814,10 +106810,12 @@
   "type": "Feature",
   "id": "node/4708773491",
   "properties": {
+    "addr:housenumber": "427",
     "addr:street": "Avenida de Mayo",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
     "name": "Central Oeste",
+    "opening_hours": "Mo-Sa 08:00-21:00",
     "source": "Reconocimiento terrestre por Kaart 2016",
     "id": "node/4708773491"
   },
@@ -128933,10 +128931,17 @@
   "type": "Feature",
   "id": "node/6282914087",
   "properties": {
+    "addr:housenumber": "2312",
+    "addr:street": "Crisólogo Larralde",
     "amenity": "pharmacy",
+    "check_date": "2026-12-03",
     "healthcare": "pharmacy",
     "name": "Once",
-    "opening_hours": "Mo-Fr 09:00-19:00",
+    "opening_hours": "Mo-Fr 09:00-19:00; Sa-Su off",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "wheelchair": "limited",
     "id": "node/6282914087"
   },
   "geometry": {
@@ -130242,16 +130247,20 @@
   "type": "Feature",
   "id": "node/6341403245",
   "properties": {
+    "addr:city": "Villa Lía",
+    "addr:postcode": "B2761",
+    "addr:street": "San Martín",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
     "name": "Grecco",
+    "phone": "+54 (2326) 49-8164",
     "id": "node/6341403245"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -59.4324008,
-      -34.1241575
+      -59.4335086,
+      -34.1269207
     ]
   }
 },
@@ -156636,7 +156645,9 @@
   "id": "node/9801931439",
   "properties": {
     "amenity": "pharmacy",
+    "contact:whatsapp": "+54 9 2644 98-8052",
     "name": "Farmacia Curie",
+    "opening_hours": "Mo-Fr 08:00-20:30; Sa 09:00-13:30",
     "phone": "+54 264 4272210",
     "id": "node/9801931439"
   },
@@ -177112,7 +177123,7 @@
   "properties": {
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
-    "name": "Abregu",
+    "name": "Abregú",
     "id": "node/11983631251"
   },
   "geometry": {
