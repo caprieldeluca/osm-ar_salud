@@ -29420,59 +29420,6 @@
 },
 {
   "type": "Feature",
-  "id": "way/802260104",
-  "properties": {
-    "amenity": "clinic",
-    "healthcare": "clinic",
-    "name": "Centro de Salud Las Palmas",
-    "operator": "Provincia del Chaco",
-    "operator:type": "Provincial",
-    "ref:sisa_codigo": "50220142126318",
-    "ref:sisa_tipologia": "ESSIDT",
-    "id": "way/802260104"
-  },
-  "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-      [
-        [
-          -58.6832927,
-          -27.047752
-        ],
-        [
-          -58.6832872,
-          -27.0476909
-        ],
-        [
-          -58.6833265,
-          -27.0476881
-        ],
-        [
-          -58.6834364,
-          -27.0476802
-        ],
-        [
-          -58.68344,
-          -27.0477204
-        ],
-        [
-          -58.6834117,
-          -27.0477224
-        ],
-        [
-          -58.6834136,
-          -27.0477433
-        ],
-        [
-          -58.6832927,
-          -27.047752
-        ]
-      ]
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "way/802260770",
   "properties": {
     "addr:full": "Laguna Leuvuco 3505",
@@ -59447,47 +59394,6 @@
 },
 {
   "type": "Feature",
-  "id": "way/1551315096",
-  "properties": {
-    "addr:city": "San Miguel de Tucumán",
-    "addr:housenumber": "279",
-    "addr:street": "9 de Julio de 1816",
-    "amenity": "clinic",
-    "building": "yes",
-    "healthcare": "clinic",
-    "name": "Clínica Mayo",
-    "id": "way/1551315096"
-  },
-  "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-      [
-        [
-          -65.2057889,
-          -26.8342859
-        ],
-        [
-          -65.2058184,
-          -26.8344248
-        ],
-        [
-          -65.20566,
-          -26.8344569
-        ],
-        [
-          -65.2056255,
-          -26.8343154
-        ],
-        [
-          -65.2057889,
-          -26.8342859
-        ]
-      ]
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "way/1551349021",
   "properties": {
     "addr:city": "Freyre",
@@ -82172,6 +82078,27 @@
 },
 {
   "type": "Feature",
+  "id": "node/5910878183",
+  "properties": {
+    "addr:city": "Concordia",
+    "addr:housenumber": "142",
+    "addr:street": "Salta",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Instituto del Diagnóstico",
+    "phone": "+543454213677",
+    "id": "node/5910878183"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -58.0148404,
+      -31.3935872
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/5931499586",
   "properties": {
     "addr:street": "Tucumán",
@@ -100351,8 +100278,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -58.7060795,
-      -27.0439064
+      -58.7068348,
+      -27.044099
     ]
   }
 },
@@ -129167,6 +129094,68 @@
     "coordinates": [
       -60.0945387,
       -38.0327549
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14461577070",
+  "properties": {
+    "addr:city": "San Miguel de Tucumán",
+    "addr:housenumber": "279",
+    "addr:street": "9 de Julio de 1816",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clínica Mayo",
+    "id": "node/14461577070"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -65.205853,
+      -26.8343461
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14462715023",
+  "properties": {
+    "amenity": "clinic",
+    "healthcare:speciality": "general",
+    "name": "CAPS Villa Marini",
+    "official_name": "Centro de Atención Primaria de Salud Villa Marini",
+    "operator": "Ministerio de Salud",
+    "operator:type": "public",
+    "short_name": "Centro de Salud Villa Marini",
+    "id": "node/14462715023"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.5009035,
+      -31.521634
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14462715024",
+  "properties": {
+    "amenity": "clinic",
+    "healthcare:speciality": "general",
+    "name": "CAPS Villa Alba",
+    "official_name": "Centro de Atención Primaria de Salud Villa Alba",
+    "operator": "Municipalidad de Santa Lucía",
+    "operator:type": "public",
+    "short_name": "Centro de Salud Villa Alba",
+    "id": "node/14462715024"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -68.5028911,
+      -31.5052198
     ]
   }
 }
