@@ -4824,12 +4824,15 @@
   "type": "Feature",
   "id": "way/524524578",
   "properties": {
+    "addr:city": "Alto Comedero",
+    "addr:street": "Avda Fray Raimundo Monfelli (ex Calle 501)",
     "alt_name": "Centro de Atención Primaria de la Salud 18 Hectáreas",
     "amenity": "doctors",
     "building": "public",
     "description": "Con atención médica diaria y con especialidades y/o otras profesiones",
     "healthcare": "doctor",
     "name": "CAPs 18 Hectáreas",
+    "official_name": "Centro de Salud Dra. Victoria Cruz",
     "id": "way/524524578"
   },
   "geometry": {
@@ -12809,6 +12812,72 @@
         [
           -64.9220976,
           -35.086317
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1590883765",
+  "properties": {
+    "addr:city": "Pichi Huinca",
+    "addr:postcode": "L6388",
+    "addr:street": "Libertad",
+    "amenity": "doctors",
+    "building": "public",
+    "emergency": "yes",
+    "healthcare": "doctor",
+    "height": "4",
+    "name": "Centro de Salud Pichi Huinca",
+    "nohousenumber": "yes",
+    "opening_hours": "Mo-Su 06:00-20:00",
+    "operator": "Zona Sanitaria II - Ministerio de Salud de La Pampa",
+    "operator:type": "public",
+    "phone": "+54 233 549-0027",
+    "roof:height": "1",
+    "roof:shape": "gabled",
+    "id": "way/1590883765"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -64.7701923,
+          -35.6498303
+        ],
+        [
+          -64.7702396,
+          -35.6497431
+        ],
+        [
+          -64.770267,
+          -35.6497529
+        ],
+        [
+          -64.7702927,
+          -35.6497055
+        ],
+        [
+          -64.770374,
+          -35.6497345
+        ],
+        [
+          -64.770341,
+          -35.6497955
+        ],
+        [
+          -64.7703756,
+          -35.6498079
+        ],
+        [
+          -64.7703356,
+          -35.6498816
+        ],
+        [
+          -64.7701923,
+          -35.6498303
         ]
       ]
     ]
@@ -47435,6 +47504,27 @@
     "coordinates": [
       -68.422896,
       -33.0749459
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14461816951",
+  "properties": {
+    "addr:city": "Villa Sarmiento",
+    "addr:postcode": "6273",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "name": "Puesto Sanitario 8 De Villa Sarmiento,",
+    "official_name": "Puesto Sanitario N° 8 De Villa Sarmiento,",
+    "ref:sisa_tipologia": "ESSIDT",
+    "id": "node/14461816951"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -64.7256982,
+      -34.1214002
     ]
   }
 }

@@ -27743,7 +27743,6 @@
     "healthcare": "hospital",
     "name": "Hospital Raúl Ángel Ferreyra",
     "old_name": "Hospital Español",
-    "operator": "Hospital Privado S. A.",
     "operator:type": "private",
     "phone": "+54 351 4438300",
     "ref:sisa_codigo": "10140142333468",
@@ -27844,6 +27843,9 @@
   "type": "Feature",
   "id": "way/296099024",
   "properties": {
+    "addr:city": "Coronel Dorrego",
+    "addr:housenumber": "350",
+    "addr:street": "37 - El Indio",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Hospital Municipal Eva Perón",
@@ -84722,6 +84724,9 @@
   "type": "Feature",
   "id": "way/1424829515",
   "properties": {
+    "addr:city": "Concordia",
+    "addr:housenumber": "75",
+    "addr:street": "Presidente Avellaneda",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "DIMEC",
@@ -89280,12 +89285,12 @@
           -33.6657719
         ],
         [
-          -65.467289,
-          -33.6656148
+          -65.4672885,
+          -33.665616
         ],
         [
-          -65.4673111,
-          -33.6656105
+          -65.4673104,
+          -33.6656083
         ],
         [
           -65.4673522,
@@ -91295,6 +91300,169 @@
         [
           -64.9442963,
           -35.6758805
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1590518178",
+  "properties": {
+    "addr:city": "Malagueño",
+    "addr:housenumber": "588",
+    "addr:postcode": "5101",
+    "addr:street": "Brigadier Juan Manuel de Rosas",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "internet_access": "yes",
+    "name": "Hospital Municipal Nuestra Señora De Nieva",
+    "operator": "Municipalidad De Malagueño",
+    "operator:type": "government",
+    "wheelchair": "yes",
+    "id": "way/1590518178"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -64.3545992,
+          -31.4632824
+        ],
+        [
+          -64.3542667,
+          -31.4633933
+        ],
+        [
+          -64.3542097,
+          -31.4633847
+        ],
+        [
+          -64.3540871,
+          -31.4631086
+        ],
+        [
+          -64.3541183,
+          -31.4630986
+        ],
+        [
+          -64.3541447,
+          -31.4631246
+        ],
+        [
+          -64.3541914,
+          -31.4631419
+        ],
+        [
+          -64.3542485,
+          -31.4631237
+        ],
+        [
+          -64.3542269,
+          -31.4630745
+        ],
+        [
+          -64.3542687,
+          -31.4630611
+        ],
+        [
+          -64.3542415,
+          -31.4629994
+        ],
+        [
+          -64.354314,
+          -31.4629762
+        ],
+        [
+          -64.3543414,
+          -31.4630387
+        ],
+        [
+          -64.3544309,
+          -31.4630101
+        ],
+        [
+          -64.354421,
+          -31.4629876
+        ],
+        [
+          -64.3545471,
+          -31.4629473
+        ],
+        [
+          -64.3546345,
+          -31.4631459
+        ],
+        [
+          -64.3546092,
+          -31.4631541
+        ],
+        [
+          -64.3546226,
+          -31.4631847
+        ],
+        [
+          -64.3545972,
+          -31.4631928
+        ],
+        [
+          -64.3546183,
+          -31.4632407
+        ],
+        [
+          -64.3545817,
+          -31.4632442
+        ],
+        [
+          -64.3545992,
+          -31.4632824
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1590792624",
+  "properties": {
+    "addr:city": "Roque Pérez",
+    "addr:full": "Presidente Peron Y Rawson",
+    "addr:postcode": "7245",
+    "addr:street": "Rawson",
+    "alt_name": "Hospital Municipal Doctor Ramón Carrillo",
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "name": "Hospital Doctor Ramón Carrillo",
+    "ref:sisa_codigo": "10066932200314",
+    "ref:sisa_tipologia": "ESCIG",
+    "id": "way/1590792624"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -59.3250218,
+          -35.4027063
+        ],
+        [
+          -59.3261154,
+          -35.4033823
+        ],
+        [
+          -59.3255137,
+          -35.4040484
+        ],
+        [
+          -59.3242534,
+          -35.4032763
+        ],
+        [
+          -59.3250218,
+          -35.4027063
         ]
       ]
     ]
@@ -96269,31 +96437,6 @@
     "coordinates": [
       -59.0138853,
       -27.452156
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/2394996785",
-  "properties": {
-    "addr:city": "Roque Pérez",
-    "addr:full": "Presidente Peron Y Rawson",
-    "addr:postcode": "7245",
-    "addr:street": "Rawson",
-    "alt_name": "Hospital Municipal Doctor Ramón Carrillo",
-    "amenity": "hospital",
-    "emergency": "no",
-    "healthcare": "hospital",
-    "name": "Hospital Doctor Ramón Carrillo",
-    "ref:sisa_codigo": "10066932200314",
-    "ref:sisa_tipologia": "ESCIG",
-    "id": "node/2394996785"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -59.3254742,
-      -35.4031702
     ]
   }
 },
@@ -102742,7 +102885,7 @@
   "type": "Feature",
   "id": "node/4092510412",
   "properties": {
-    "addr:city": "PARERA",
+    "addr:city": "Parera",
     "addr:housenumber": "462",
     "addr:postcode": "6213",
     "addr:street": "Doctor Martinez Zuviría",
@@ -104147,23 +104290,6 @@
     "coordinates": [
       -64.505507,
       -31.4394438
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/4126309890",
-  "properties": {
-    "amenity": "hospital",
-    "healthcare": "hospital",
-    "name": "hospital municipal \" Eva Peròn\"",
-    "id": "node/4126309890"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -61.2758652,
-      -38.7241039
     ]
   }
 },
@@ -115104,23 +115230,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/7391370473",
-  "properties": {
-    "amenity": "hospital",
-    "healthcare": "hospital",
-    "name": "Centro de Salud de Pichihunca",
-    "id": "node/7391370473"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -64.7701228,
-      -35.6501215
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/7391370474",
   "properties": {
     "amenity": "hospital",
@@ -120766,7 +120875,7 @@
   "id": "node/10052531067",
   "properties": {
     "addr:city": "Concepción del Bermejo",
-    "addr:housenumber": "535",
+    "addr:housenumber": "635",
     "addr:postcode": "3708",
     "addr:street": "Avenida San Martín",
     "amenity": "hospital",
@@ -125005,6 +125114,26 @@
     "coordinates": [
       -60.7087971,
       -31.6401808
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14460776487",
+  "properties": {
+    "addr:city": "Córdoba",
+    "addr:housenumber": "2198",
+    "addr:street": "Avenida Pablo Ricchieri",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital Raúl Ángel Ferreyra",
+    "id": "node/14460776487"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -64.176411,
+      -31.4361009
     ]
   }
 }
