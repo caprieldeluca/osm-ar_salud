@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-10T10:57:52Z",
-    "timestamp_areas_base": "2026-12-10T03:51:59Z",
+    "timestamp_osm_base": "2026-12-11T11:53:51Z",
+    "timestamp_areas_base": "2026-12-11T08:17:27Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -349,8 +349,10 @@
   "lat": -34.7524819,
   "lon": -58.3431685,
   "tags": {
-    "addr:full": "Avenida Eva Perón 4798",
+    "addr:city": "San José",
+    "addr:housenumber": "4798",
     "addr:postcode": "1834",
+    "addr:street": "Avenida Eva Perón",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Hospital Gabriela Carriquiriborde",
@@ -384,8 +386,9 @@
   "lon": -58.2512263,
   "tags": {
     "addr:city": "Balcarce",
+    "addr:housenumber": "926",
     "addr:postcode": "7620",
-    "addr:street": "Calle 19",
+    "addr:street": "19 - Roca",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Hospital Municipal"
@@ -3558,6 +3561,9 @@
   "lat": -37.4545587,
   "lon": -61.9388680,
   "tags": {
+    "addr:city": "Coronel Suárez",
+    "addr:housenumber": "599",
+    "addr:street": "Garibaldi",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Hospital Municipal “Doctor Raúl Caccavo”"
@@ -5665,8 +5671,8 @@
 {
   "type": "node",
   "id": 3274972361,
-  "lat": -34.4517105,
-  "lon": -58.7911329,
+  "lat": -34.4517503,
+  "lon": -58.7913260,
   "tags": {
     "addr:city": "Del Viso",
     "addr:housenumber": "6801",
@@ -6976,6 +6982,7 @@
   "lon": -60.9364683,
   "tags": {
     "addr:city": "Esperanza",
+    "addr:housenumber": "2693",
     "addr:postcode": "S3080",
     "addr:street": "Reverendo Padre Arnoldo Janssen",
     "amenity": "hospital",
@@ -14317,6 +14324,9 @@
   "lat": -29.3967424,
   "lon": -66.8423123,
   "tags": {
+    "addr:city": "La Rioja",
+    "addr:housenumber": "550",
+    "addr:street": "Benavídez",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "ERI"
@@ -18383,8 +18393,11 @@
   "lat": -34.8581752,
   "lon": -57.9059261,
   "tags": {
+    "addr:city": "Ensenada",
     "addr:full": "La Merced 383",
+    "addr:housenumber": "383",
     "addr:postcode": "1925",
+    "addr:street": "La Merced",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Clinica De La Comunidad",
@@ -20853,9 +20866,9 @@
   "lon": -58.8389959,
   "tags": {
     "addr:city": "Corrientes",
-    "addr:housenumber": "1050",
+    "addr:housenumber": "1902",
     "addr:postcode": "3400",
-    "addr:street": "Necochea",
+    "addr:street": "José Ramón Vidal",
     "amenity": "hospital",
     "emergency": "yes",
     "healthcare": "hospital",
@@ -21534,6 +21547,9 @@
   "lat": -41.9654660,
   "lon": -71.5337125,
   "tags": {
+    "addr:city": "El Bolsón",
+    "addr:housenumber": "2635",
+    "addr:street": "Perito Moreno",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Hospital de El Bolsón"
@@ -22772,6 +22788,7 @@
   "lon": -60.9288183,
   "tags": {
     "addr:city": "Esperanza",
+    "addr:housenumber": "2381",
     "addr:postcode": "3080",
     "addr:street": "General Manuel Belgrano",
     "amenity": "hospital",
@@ -23266,17 +23283,6 @@
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Dsipensario Municipal Dr, Sichar Valdez"
-  }
-},
-{
-  "type": "node",
-  "id": 13037725546,
-  "lat": -31.2600276,
-  "lon": -64.0978724,
-  "tags": {
-    "amenity": "hospital",
-    "healthcare": "doctor",
-    "name": "Centro de Salud Nº4 - Zacarías Núñez"
   }
 },
 {
@@ -25485,25 +25491,6 @@
 },
 {
   "type": "way",
-  "id": 71069326,
-  "nodes": [
-    846495500,
-    846495501,
-    846495502,
-    11504382583,
-    11504382582,
-    846495503,
-    11504382581,
-    846495504,
-    846495500
-  ],
-  "tags": {
-    "amenity": "hospital",
-    "healthcare": "hospital"
-  }
-},
-{
-  "type": "way",
   "id": 71165537,
   "nodes": [
     847235137,
@@ -25513,6 +25500,9 @@
     847235137
   ],
   "tags": {
+    "addr:city": "Dolores",
+    "addr:housenumber": "495",
+    "addr:street": "Buenos Aires",
     "amenity": "hospital",
     "building": "yes",
     "healthcare": "hospital",
@@ -25533,6 +25523,9 @@
     847235145
   ],
   "tags": {
+    "addr:city": "Dolores",
+    "addr:housenumber": "450",
+    "addr:street": "Vucetich",
     "amenity": "hospital",
     "building": "yes",
     "healthcare": "hospital",
@@ -27741,8 +27734,11 @@
     1730836063
   ],
   "tags": {
+    "addr:city": "Ensenada",
     "addr:full": "San Martín 328",
+    "addr:housenumber": "350",
     "addr:postcode": "1925",
+    "addr:street": "San Martín",
     "amenity": "hospital",
     "emergency": "yes",
     "healthcare": "hospital",
@@ -30381,8 +30377,12 @@
     2342829868
   ],
   "tags": {
+    "addr:city": "Corrientes",
+    "addr:housenumber": "1902",
+    "addr:street": "José Ramón Vidal",
     "amenity": "hospital",
-    "healthcare": "hospital"
+    "healthcare": "hospital",
+    "name": "Hospital José Ramón Vidal"
   }
 },
 {
@@ -31703,6 +31703,9 @@
     11957112293
   ],
   "tags": {
+    "addr:city": "Coronel Vidal",
+    "addr:housenumber": "250",
+    "addr:street": "General Belgrano",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Hospital E. Aristizábal"
@@ -50165,7 +50168,7 @@
   ],
   "tags": {
     "addr:city": "El Calafate",
-    "addr:housenumber": "465",
+    "addr:housenumber": "453",
     "addr:postcode": "Z9405",
     "addr:street": "Avenida Jorge Newbery",
     "amenity": "hospital",
@@ -56357,7 +56360,7 @@
   ],
   "tags": {
     "addr:city": "Coronel Pringles",
-    "addr:housenumber": "1650",
+    "addr:housenumber": "1652",
     "addr:postcode": "7530",
     "addr:street": "Avenida 25 de Mayo",
     "amenity": "hospital",
@@ -58027,7 +58030,7 @@
     "amenity": "hospital",
     "building": "hospital",
     "healthcare": "hospital",
-    "name": "Centro de Salud Nº4 - Zacarías Núñez",
+    "name": "Centro de Salud n.º 4 - Zacarías Núñez",
     "phone": "+54 351 385 3589",
     "website": "https://coloniatirolesa.gov.ar/"
   }
@@ -58333,6 +58336,8 @@
     13096347687
   ],
   "tags": {
+    "addr:city": "Emilio V. Bunge",
+    "addr:street": "Doctor Mantero",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Centro de Salud Emilio Bunge"
@@ -58552,6 +58557,9 @@
     13098242408
   ],
   "tags": {
+    "addr:city": "Ensenada",
+    "addr:housenumber": "237",
+    "addr:street": "Don Bosco",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "iMel Instituto Laboral"
@@ -58642,6 +58650,9 @@
     13098427917
   ],
   "tags": {
+    "addr:city": "Ensenada",
+    "addr:housenumber": "281",
+    "addr:street": "Sidotti",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "CIEN Centro de Imágenes"
@@ -59206,6 +59217,9 @@
     13299220492
   ],
   "tags": {
+    "addr:city": "Del Viso",
+    "addr:housenumber": "550",
+    "addr:street": "Diego Cruz",
     "amenity": "hospital",
     "healthcare": "hospital",
     "name": "Hospital Municipal de Pediatría Federico Falcón"
@@ -104364,54 +104378,6 @@
   "id": 6124516624,
   "lat": -35.8867522,
   "lon": -57.8900138
-},
-{
-  "type": "node",
-  "id": 846495500,
-  "lat": -36.3172199,
-  "lon": -57.6893951
-},
-{
-  "type": "node",
-  "id": 846495501,
-  "lat": -36.3172078,
-  "lon": -57.6894492
-},
-{
-  "type": "node",
-  "id": 846495502,
-  "lat": -36.3178919,
-  "lon": -57.6911173
-},
-{
-  "type": "node",
-  "id": 846495503,
-  "lat": -36.3186431,
-  "lon": -57.6906199
-},
-{
-  "type": "node",
-  "id": 846495504,
-  "lat": -36.3179305,
-  "lon": -57.6889502
-},
-{
-  "type": "node",
-  "id": 11504382581,
-  "lat": -36.3179661,
-  "lon": -57.6889631
-},
-{
-  "type": "node",
-  "id": 11504382582,
-  "lat": -36.3186351,
-  "lon": -57.6906813
-},
-{
-  "type": "node",
-  "id": 11504382583,
-  "lat": -36.3179379,
-  "lon": -57.6911337
 },
 {
   "type": "node",
