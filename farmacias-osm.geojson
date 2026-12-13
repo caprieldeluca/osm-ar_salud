@@ -20450,6 +20450,44 @@
 },
 {
   "type": "Feature",
+  "id": "way/513208940",
+  "properties": {
+    "amenity": "pharmacy",
+    "building": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia San Isidro",
+    "id": "way/513208940"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -64.7903339,
+          -23.8131372
+        ],
+        [
+          -64.7904726,
+          -23.8133624
+        ],
+        [
+          -64.7904148,
+          -23.8133921
+        ],
+        [
+          -64.7902753,
+          -23.8131681
+        ],
+        [
+          -64.7903339,
+          -23.8131372
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "way/513221813",
   "properties": {
     "amenity": "pharmacy",
@@ -24088,6 +24126,8 @@
   "type": "Feature",
   "id": "way/555590276",
   "properties": {
+    "addr:city": "Córdoba",
+    "addr:housenumber": "36",
     "addr:street": "Avenida General Paz",
     "amenity": "pharmacy",
     "brand": "Farmacity",
@@ -87473,12 +87513,16 @@
   "type": "Feature",
   "id": "node/3986618291",
   "properties": {
+    "addr:city": "Córdoba",
+    "addr:housenumber": "294",
+    "addr:street": "Avenida Vélez Sarsfield",
     "amenity": "pharmacy",
     "brand": "Farmacity",
     "brand:wikidata": "Q5856076",
     "brand:wikipedia": "es:Farmacity",
     "healthcare": "pharmacy",
     "name": "Farmacity",
+    "opening_hours": "24/7",
     "id": "node/3986618291"
   },
   "geometry": {
@@ -87529,15 +87573,21 @@
   "type": "Feature",
   "id": "node/3986618313",
   "properties": {
+    "addr:city": "Córdoba",
+    "addr:housenumber": "17",
+    "addr:street": "Rosario de Santa Fe",
     "amenity": "pharmacy",
+    "brand": "Farmacity",
+    "brand:wikidata": "Q5856076",
     "healthcare": "pharmacy",
+    "name": "Farmacity",
     "id": "node/3986618313"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -64.1835656,
-      -31.4160286
+      -64.1836111,
+      -31.4160435
     ]
   }
 },
@@ -89650,6 +89700,9 @@
   "type": "Feature",
   "id": "node/4159262419",
   "properties": {
+    "addr:city": "Córdoba",
+    "addr:housenumber": "336",
+    "addr:street": "9 de Julio",
     "amenity": "pharmacy",
     "brand": "Farmacity",
     "brand:wikidata": "Q5856076",
@@ -89661,8 +89714,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -64.1881614,
-      -31.4132877
+      -64.1881737,
+      -31.4133666
     ]
   }
 },
@@ -138126,7 +138179,7 @@
   "properties": {
     "addr:city": "Leandro N. Alem",
     "addr:housenumber": "615",
-    "addr:postcode": "3115",
+    "addr:postcode": "3315",
     "addr:street": "Rivadavia",
     "amenity": "pharmacy",
     "dispensing": "yes",
@@ -189667,6 +189720,111 @@
     "coordinates": [
       -58.561515,
       -34.6438138
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14484910556",
+  "properties": {
+    "addr:city": "El Bolsón",
+    "addr:housenumber": "2075",
+    "addr:postcode": "8430",
+    "addr:street": "Avenida San Martín",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia de la Patagonia",
+    "id": "node/14484910556"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.5368439,
+      -41.9714005
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14484911951",
+  "properties": {
+    "addr:city": "El Bolsón",
+    "addr:housenumber": "2243",
+    "addr:postcode": "8430",
+    "addr:street": "Avenida San Martín",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Andina",
+    "id": "node/14484911951"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.5365122,
+      -41.9696809
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14484926301",
+  "properties": {
+    "addr:city": "El Bolsón",
+    "addr:housenumber": "1192",
+    "addr:postcode": "8430",
+    "addr:street": "Avenida San Martín",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia El Bolsón",
+    "id": "node/14484926301"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.5394407,
+      -41.9808496
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14484929723",
+  "properties": {
+    "addr:city": "El Bolsón",
+    "addr:housenumber": "2695",
+    "addr:postcode": "8430",
+    "addr:street": "25 de Mayo",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Emanuel",
+    "id": "node/14484929723"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.5325417,
+      -41.9653436
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14484930564",
+  "properties": {
+    "addr:city": "El Bolsón",
+    "addr:housenumber": "3520",
+    "addr:postcode": "8430",
+    "addr:street": "Avenida Sarmiento",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Favaloro",
+    "id": "node/14484930564"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -71.5364741,
+      -41.9559332
     ]
   }
 }
