@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-13T09:56:06Z",
-    "timestamp_areas_base": "2026-12-13T05:17:16Z",
+    "timestamp_osm_base": "2026-12-14T10:30:05Z",
+    "timestamp_areas_base": "2026-12-14T03:50:25Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -10233,23 +10233,6 @@
     "payment:credit_cards": "yes",
     "phone": "+54 341 5586060",
     "website": "https://www.facebook.com/farmaciaminiellobaigorria/"
-  }
-},
-{
-  "type": "node",
-  "id": 2291604638,
-  "lat": -33.6835170,
-  "lon": -59.6624680,
-  "tags": {
-    "addr:city": "San Pedro",
-    "addr:country": "AR",
-    "addr:housenumber": "601",
-    "addr:postcode": "B2930",
-    "addr:street": "Avenida 3 de Febrero",
-    "amenity": "pharmacy",
-    "dispensing": "yes",
-    "healthcare": "pharmacy",
-    "name": "Botta"
   }
 },
 {
@@ -37274,15 +37257,14 @@
   "type": "node",
   "id": 4591223509,
   "lat": -34.6329673,
-  "lon": -58.4255769,
+  "lon": -58.4255568,
   "tags": {
     "amenity": "pharmacy",
     "brand": "Farmacity",
     "brand:wikidata": "Q5856076",
     "brand:wikipedia": "es:Farmacity",
     "healthcare": "pharmacy",
-    "name": "Farmacity",
-    "source": "Reconocimiento cartográfico 2016 por KG"
+    "name": "Farmacity"
   }
 },
 {
@@ -54684,13 +54666,14 @@
   "lat": -33.6780893,
   "lon": -59.6663964,
   "tags": {
+    "addr:city": "San Pedro",
     "addr:housenumber": "802",
     "addr:postcode": "2930",
     "addr:street": "25 de Mayo",
     "amenity": "pharmacy",
     "contact:phone": "+54 3329 42 5253",
     "healthcare": "pharmacy",
-    "name": "La Central"
+    "name": "Farmacia La Central"
   }
 },
 {
@@ -64514,8 +64497,8 @@
 {
   "type": "node",
   "id": 7230750969,
-  "lat": -27.3895715,
-  "lon": -55.9119329,
+  "lat": -27.3896113,
+  "lon": -55.9118927,
   "tags": {
     "addr:city": "Posadas",
     "addr:housenumber": "4593",
@@ -64523,8 +64506,11 @@
     "addr:street": "Avenida Santa Catalina",
     "amenity": "pharmacy",
     "dispensing": "yes",
+    "drive_through": "no",
     "healthcare": "pharmacy",
-    "name": "Farmac"
+    "name": "Farmac",
+    "opening_hours": "Mo-Fr 08:00-23:00",
+    "phone": "+54 9 376 4493010"
   }
 },
 {
@@ -71485,20 +71471,6 @@
     "dispensing": "yes",
     "healthcare": "pharmacy",
     "name": "DHFarma"
-  }
-},
-{
-  "type": "node",
-  "id": 8294631826,
-  "lat": -27.3895750,
-  "lon": -55.9118756,
-  "tags": {
-    "addr:housenumber": "4593",
-    "addr:street": "Avenida Santa Catalina",
-    "amenity": "pharmacy",
-    "name": "Farmac",
-    "opening_hours": "Mo-Fr 08:00-23:00",
-    "phone": "+54 3764493010"
   }
 },
 {
@@ -92826,8 +92798,8 @@
 {
   "type": "node",
   "id": 11873441949,
-  "lat": -34.6215318,
-  "lon": -58.4280572,
+  "lat": -34.6215252,
+  "lon": -58.4280652,
   "tags": {
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
@@ -101776,6 +101748,276 @@
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
     "name": "Farmacia Favaloro"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944728,
+  "lat": -33.6769555,
+  "lon": -59.6632593,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "485",
+    "addr:postcode": "B2930",
+    "addr:street": "Carlos Pellegrini",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Botta Centro",
+    "phone": "+54 3329 42-5629"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944729,
+  "lat": -33.6773862,
+  "lon": -59.6691887,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "899",
+    "addr:postcode": "B2930",
+    "addr:street": "Miguel Porta",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Otero",
+    "phone": "+54 3329 42-7202"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944730,
+  "lat": -33.6945425,
+  "lon": -59.6790096,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:postcode": "2930",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Antelo"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944731,
+  "lat": -33.6866628,
+  "lon": -59.6651177,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "1601",
+    "addr:postcode": "B2930",
+    "addr:street": "Avenida Sarmiento",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Cedraschi",
+    "phone": "+54 3329 42-6755"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944732,
+  "lat": -33.6859806,
+  "lon": -59.6584252,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "1201",
+    "addr:postcode": "B2930",
+    "addr:street": "Avenida 3 de Febrero",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Marzorati",
+    "phone": "+54 3329 42-3988"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944733,
+  "lat": -33.6844207,
+  "lon": -59.6603880,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "1080",
+    "addr:postcode": "B2930",
+    "addr:street": "Litoral",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Carrizo",
+    "phone": "+54 3329 43-0669"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944734,
+  "lat": -33.6791471,
+  "lon": -59.6583455,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "390",
+    "addr:postcode": "B2930",
+    "addr:street": "Avenida Sarmiento",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Pierdominici",
+    "phone": "+54 3329 42-7302"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944735,
+  "lat": -33.6808653,
+  "lon": -59.6604114,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "665",
+    "addr:postcode": "B2930",
+    "addr:street": "San Martín",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Molina",
+    "phone": "+54 3329 42-6424"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944736,
+  "lat": -33.6784832,
+  "lon": -59.6641157,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "150",
+    "addr:postcode": "B2930",
+    "addr:street": "San Martín",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Pasteur",
+    "phone": "+54 3329 42-3838"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944737,
+  "lat": -33.6804856,
+  "lon": -59.6676276,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "1101",
+    "addr:postcode": "B2930",
+    "addr:street": "Bartolomé Mitre",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Select",
+    "phone": "+54 3329 42-5364"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944738,
+  "lat": -33.6807270,
+  "lon": -59.6743389,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "1565",
+    "addr:street": "Avenida 11 de Septiembre",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Liliana Martinez",
+    "phone": "+54 3329 42-2722"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944739,
+  "lat": -33.6821478,
+  "lon": -59.6706954,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "1500",
+    "addr:postcode": "B2930",
+    "addr:street": "Belgrano",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Grau",
+    "phone": "+54 3329 42-0420"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944740,
+  "lat": -33.6832783,
+  "lon": -59.6629759,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "601",
+    "addr:postcode": "B2930",
+    "addr:street": "Avenida 3 de Febrero",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Botta",
+    "phone": "+54 3329 42-5766"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944741,
+  "lat": -33.6887031,
+  "lon": -59.6745484,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "2440",
+    "addr:postcode": "B2930",
+    "addr:street": "Bartolomé Mitre",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Libertad",
+    "phone": "+54 3329 42-6137"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944742,
+  "lat": -33.6853180,
+  "lon": -59.6526763,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "1699",
+    "addr:postcode": "B2930",
+    "addr:street": "San Martín",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Gustavo Molina",
+    "phone": "+54 3329 42-3872"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944743,
+  "lat": -33.6853553,
+  "lon": -59.6766479,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "500",
+    "addr:postcode": "B2930",
+    "addr:street": "Doctor Edgardo Casella",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Lavagnino",
+    "phone": "+54 3329 42-3950"
+  }
+},
+{
+  "type": "node",
+  "id": 14488944744,
+  "lat": -33.6746572,
+  "lon": -59.6705189,
+  "tags": {
+    "addr:city": "San Pedro",
+    "addr:housenumber": "755",
+    "addr:postcode": "B2930",
+    "addr:street": "Ayacucho",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Rochetti",
+    "phone": "+54 3329 42-2215"
   }
 },
 {
@@ -122577,6 +122819,59 @@
   }
 },
 {
+  "type": "way",
+  "id": 1594103740,
+  "nodes": [
+    14487850985,
+    14487850986,
+    14487850987,
+    14487850988,
+    14487850989,
+    14487850985
+  ],
+  "tags": {
+    "amenity": "pharmacy",
+    "building": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia San Jose"
+  }
+},
+{
+  "type": "way",
+  "id": 1594103741,
+  "nodes": [
+    14487850990,
+    14487850991,
+    14487850992,
+    14487850993,
+    14487850990
+  ],
+  "tags": {
+    "amenity": "pharmacy",
+    "building": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Cascone"
+  }
+},
+{
+  "type": "way",
+  "id": 1594106294,
+  "nodes": [
+    14487899453,
+    14487899458,
+    14487899454,
+    14487899455,
+    14487899456,
+    14487899453
+  ],
+  "tags": {
+    "amenity": "pharmacy",
+    "building": "yes",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Mazolla"
+  }
+},
+{
   "type": "relation",
   "id": 12582196,
   "members": [
@@ -129415,6 +129710,90 @@
   "id": 14462667022,
   "lat": -31.4644503,
   "lon": -64.3575292
+},
+{
+  "type": "node",
+  "id": 14487899453,
+  "lat": -31.4633273,
+  "lon": -64.3571831
+},
+{
+  "type": "node",
+  "id": 14487899454,
+  "lat": -31.4633582,
+  "lon": -64.3570751
+},
+{
+  "type": "node",
+  "id": 14487899455,
+  "lat": -31.4634154,
+  "lon": -64.3571006
+},
+{
+  "type": "node",
+  "id": 14487899456,
+  "lat": -31.4633902,
+  "lon": -64.3572052
+},
+{
+  "type": "node",
+  "id": 14487899458,
+  "lat": -31.4633534,
+  "lon": -64.3570916
+},
+{
+  "type": "node",
+  "id": 14487850985,
+  "lat": -31.4630652,
+  "lon": -64.3552060
+},
+{
+  "type": "node",
+  "id": 14487850986,
+  "lat": -31.4631100,
+  "lon": -64.3551780
+},
+{
+  "type": "node",
+  "id": 14487850987,
+  "lat": -31.4631449,
+  "lon": -64.3550776
+},
+{
+  "type": "node",
+  "id": 14487850988,
+  "lat": -31.4630373,
+  "lon": -64.3550367
+},
+{
+  "type": "node",
+  "id": 14487850989,
+  "lat": -31.4629965,
+  "lon": -64.3551803
+},
+{
+  "type": "node",
+  "id": 14487850990,
+  "lat": -31.4632922,
+  "lon": -64.3549877
+},
+{
+  "type": "node",
+  "id": 14487850991,
+  "lat": -31.4633351,
+  "lon": -64.3548254
+},
+{
+  "type": "node",
+  "id": 14487850992,
+  "lat": -31.4635293,
+  "lon": -64.3549001
+},
+{
+  "type": "node",
+  "id": 14487850993,
+  "lat": -31.4634795,
+  "lon": -64.3550659
 },
 {
   "type": "node",
