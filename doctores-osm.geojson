@@ -8680,6 +8680,51 @@
 },
 {
   "type": "Feature",
+  "id": "way/1052070569",
+  "properties": {
+    "addr:city": "Rosario",
+    "addr:country": "AR",
+    "addr:housenumber": "104",
+    "addr:state": "Santa Fe",
+    "addr:street": "Malabia",
+    "amenity": "doctors",
+    "building": "commercial",
+    "health_facility:type": "office",
+    "healthcare": "doctors",
+    "level": "0",
+    "name": "Consultorios Malabia",
+    "id": "way/1052070569"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -60.7618876,
+          -32.9309631
+        ],
+        [
+          -60.7617877,
+          -32.9309601
+        ],
+        [
+          -60.7617906,
+          -32.9308915
+        ],
+        [
+          -60.7618905,
+          -32.9308944
+        ],
+        [
+          -60.7618876,
+          -32.9309631
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "way/1053966775",
   "properties": {
     "amenity": "doctors",
@@ -39591,6 +39636,9 @@
   "type": "Feature",
   "id": "node/10974209911",
   "properties": {
+    "addr:city": "Gualeguaychú",
+    "addr:housenumber": "1103",
+    "addr:street": "Miguel de Güemes",
     "amenity": "doctors",
     "healthcare": "doctor",
     "name": "Centro de Salud Juan Baggio",
@@ -42142,19 +42190,19 @@
   "type": "Feature",
   "id": "node/12034139499",
   "properties": {
-    "addr:housenumber": "4300",
-    "addr:street": "Rubia Moreno",
+    "addr:full": "Calle 5 y Santa Catalina",
+    "alt_name": "CAMM N°1 Tabla Redonda",
     "amenity": "doctors",
     "healthcare": "doctor",
     "name": "CAMM Tabla Redonda",
-    "phone": "+54 385 699 8004",
+    "phone": "+54 385 699 8004;+543856998004",
     "id": "node/12034139499"
   },
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -64.2111379,
-      -27.745409
+      -64.2106873,
+      -27.7441196
     ]
   }
 },
@@ -46571,24 +46619,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/13936975801",
-  "properties": {
-    "addr:street": "Calle 5 y Santa Catalina",
-    "amenity": "doctors",
-    "name": "CAMM N°1 Tabla Redonda",
-    "phone": "+543856998004",
-    "id": "node/13936975801"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -64.210577,
-      -27.7441629
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/13954843063",
   "properties": {
     "amenity": "doctors",
@@ -47609,6 +47639,80 @@
     "coordinates": [
       -67.8301698,
       -38.9808934
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14490984340",
+  "properties": {
+    "addr:city": "Córdoba",
+    "addr:housenumber": "546e",
+    "addr:postcode": "5000",
+    "addr:street": "Humberto Primo",
+    "amenity": "doctors",
+    "contact:whatsapp": "+54 3513869780",
+    "email": "info@reyes-giobellina.com.ar",
+    "healthcare": "doctor",
+    "healthcare:speciality": "ophthalmology",
+    "name": "Clínica de Ojos Reyes Giobellina Oftalmologia",
+    "website": "https://reyes-giobellina.com.ar/",
+    "id": "node/14490984340"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -64.18933,
+      -31.4077658
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14490984341",
+  "properties": {
+    "addr:city": "Córdoba",
+    "addr:housenumber": "546e",
+    "addr:postcode": "5000",
+    "addr:street": "Humberto Primo",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "healthcare:speciality": "neurology",
+    "name": "Instituto Modelo de Neurología Lennox",
+    "phone": "+54 3514235128",
+    "website": "https://institutolennox.com.ar/",
+    "id": "node/14490984341"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -64.1892413,
+      -31.4077438
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14494006403",
+  "properties": {
+    "addr:city": "La Plata",
+    "addr:housenumber": "638",
+    "addr:postcode": "1900",
+    "addr:street": "Calle 64",
+    "amenity": "doctors",
+    "healthcare": "doctor",
+    "healthcare:speciality": "dermatology;paediatrics;gynaecology;ecography;general;nutrition",
+    "name": "Grupo Médico",
+    "opening_hours": "Mo-Fr 09:00-19:00",
+    "phone": "+5492214214305",
+    "website": "https://www.neocita.com/grupomedico#",
+    "id": "node/14494006403"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -57.9376563,
+      -34.9249976
     ]
   }
 }
