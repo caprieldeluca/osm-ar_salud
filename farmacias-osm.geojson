@@ -36987,10 +36987,11 @@
     "addr:state": "Santa Fe",
     "addr:street": "Malabia",
     "amenity": "pharmacy",
-    "building:part": "retail",
-    "check_date": "2026-11-09",
+    "check_date": "2026-12-19",
+    "check_date:opening_hours": "2026-12-19",
     "level": "0",
     "name": "Farmacia Malabia",
+    "opening_hours": "Mo-Fr 08:30-20:30; Sa 09:00-13:00,16:30-20:30; Su,PH off",
     "id": "way/1052070572"
   },
   "geometry": {
@@ -44469,6 +44470,89 @@
 },
 {
   "type": "Feature",
+  "id": "way/1595741141",
+  "properties": {
+    "addr:city": "Río Gallegos",
+    "addr:housenumber": "536",
+    "addr:postcode": "9400",
+    "addr:street": "25 de Mayo",
+    "amenity": "pharmacy",
+    "building": "commercial",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "Autofarma Santa Cruz",
+    "id": "way/1595741141"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -69.2179208,
+          -51.6279188
+        ],
+        [
+          -69.21798,
+          -51.6279704
+        ],
+        [
+          -69.2178188,
+          -51.6280417
+        ],
+        [
+          -69.2177597,
+          -51.6279902
+        ],
+        [
+          -69.2179208,
+          -51.6279188
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "way/1596077084",
+  "properties": {
+    "amenity": "pharmacy",
+    "building": "commercial",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "operator": "La Franco",
+    "id": "way/1596077084"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -69.2126312,
+          -51.6358189
+        ],
+        [
+          -69.2126596,
+          -51.6361886
+        ],
+        [
+          -69.2125681,
+          -51.6362113
+        ],
+        [
+          -69.2122876,
+          -51.6359741
+        ],
+        [
+          -69.2126312,
+          -51.6358189
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/302101971",
   "properties": {
     "amenity": "pharmacy",
@@ -44480,23 +44564,6 @@
     "coordinates": [
       -62.2755771,
       -38.6960235
-    ]
-  }
-},
-{
-  "type": "Feature",
-  "id": "node/302101973",
-  "properties": {
-    "amenity": "pharmacy",
-    "dispensing": "yes",
-    "healthcare": "pharmacy",
-    "id": "node/302101973"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -62.2833395,
-      -38.6965636
     ]
   }
 },
@@ -174771,8 +174838,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -71.5980402,
-      -42.0619421
+      -71.5982496,
+      -42.0616541
     ]
   }
 },
@@ -175835,6 +175902,7 @@
   "id": "node/11754245251",
   "properties": {
     "amenity": "pharmacy",
+    "dispensing": "yes",
     "healthcare": "pharmacy",
     "name": "Farmacia Santa Cruz",
     "id": "node/11754245251"
@@ -183112,9 +183180,13 @@
   "type": "Feature",
   "id": "node/12860743925",
   "properties": {
+    "addr:city": "San Luis",
+    "addr:postcode": "5700",
+    "addr:street": "Estado de Israel",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
     "name": "Niño de Praga",
+    "phone": "+542664614057",
     "id": "node/12860743925"
   },
   "geometry": {
@@ -184111,8 +184183,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -58.3748401,
-      -34.6112989
+      -58.3748937,
+      -34.6113022
     ]
   }
 },
