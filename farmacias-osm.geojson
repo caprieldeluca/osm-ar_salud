@@ -44553,6 +44553,51 @@
 },
 {
   "type": "Feature",
+  "id": "way/1597043894",
+  "properties": {
+    "amenity": "pharmacy",
+    "building": "commercial",
+    "building:levels": "1",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "height": "6",
+    "id": "way/1597043894"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -69.2197888,
+          -51.6253398
+        ],
+        [
+          -69.2197019,
+          -51.6252665
+        ],
+        [
+          -69.2197217,
+          -51.6252107
+        ],
+        [
+          -69.2199035,
+          -51.6251277
+        ],
+        [
+          -69.2200263,
+          -51.6252313
+        ],
+        [
+          -69.2197888,
+          -51.6253398
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/302101971",
   "properties": {
     "amenity": "pharmacy",
@@ -103371,9 +103416,11 @@
   "properties": {
     "addr:street": "General Julio Argentino Roca",
     "amenity": "pharmacy",
+    "check_date:opening_hours": "2026-12-22",
     "dispensing": "yes",
     "drive_through": "no",
     "name": "Farmacia Roca",
+    "opening_hours": "Mo-Fr 08:30-12:30,16:00-20:00; Sa 08:30-13:00",
     "wheelchair": "yes",
     "id": "node/4669292898"
   },
@@ -190362,6 +190409,41 @@
     "coordinates": [
       -65.4866318,
       -24.9028222
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14512435559",
+  "properties": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacia S.T.I.A",
+    "id": "node/14512435559"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -65.4608449,
+      -33.671873
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14516500530",
+  "properties": {
+    "amenity": "pharmacy",
+    "check_date": "2026-12-23",
+    "healthcare": "pharmacy",
+    "name": "Buenos Vientos",
+    "id": "node/14516500530"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -72.8836691,
+      -49.3332688
     ]
   }
 }
