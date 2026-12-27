@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.3.7",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-26T02:45:34Z",
-    "timestamp_areas_base": "2026-12-26T01:18:05Z",
+    "timestamp_osm_base": "2026-12-27T02:15:44Z",
+    "timestamp_areas_base": "2026-12-27T01:31:08Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -76260,14 +76260,15 @@
     "addr:street": "Avenida Belgrano",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
-    "name": "Del Pueblo",
+    "mobile": "+54 381 581-0674",
+    "name": "Farmacias del pueblo Av. Belgrano",
     "opening_hours": "Mo-Sa 08:00-23:00",
-    "operator": "BRAVO CARLOS ALBERTO",
-    "phone": "+543814527784",
-    "ref:sisa_codigo": "70900842397592",
+    "operator": "Bradel Del Pueblo SRL",
+    "phone": "2566522",
+    "ref:sisa_codigo": "70900842397683",
     "ref:sisa_tipologia": "FARMACIA",
     "ref:vatin": "AR33702413309",
-    "website": "https://www.farmaciasdelpueblo.com.ar/"
+    "website": "https://www.farmaciadelpueblo.com.ar/"
   }
 },
 {
@@ -85780,11 +85781,15 @@
     "addr:street": "Avenida Belgrano",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
-    "name": "Del Valle",
-    "operator": "ALVAREZ ROSA DEL VALLE",
-    "phone": "+543814237102",
+    "mobile": "+54 381 581-0674",
+    "name": "Farmacias del pueblo Av. Belgrano 3",
+    "opening_hours": "Mo-Fr 08:00-22:00; Sa 08:00-14:00, 17:00-22:00",
+    "operator": "Bradel Del Pueblo SRL",
+    "phone": "2566522",
+    "ref:sisa_codigo": "70900842397683",
     "ref:sisa_tipologia": "FARMACIA",
-    "ref:vatin": "AR27129192297"
+    "ref:vatin": "AR33702413309",
+    "website": "https://www.farmaciadelpueblo.com.ar/"
   }
 },
 {
@@ -85819,14 +85824,15 @@
     "addr:street": "Avenida Belgrano",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
-    "name": "Farmacias Del Pueblo",
+    "mobile": "+54 381 581-0674",
+    "name": "Farmacias del pueblo Av. Belgrano 2",
     "opening_hours": "Mo-Fr 08:00-22:00; Sa 08:00-14:00, 17:00-22:00",
-    "operator": "MEDCON S.R.L.",
-    "phone": "+543814239000;+543814329000",
-    "ref:sisa_codigo": "70900842397466",
+    "operator": "Bradel Del Pueblo SRL",
+    "phone": "2556691",
+    "ref:sisa_codigo": "70900842397683",
     "ref:sisa_tipologia": "FARMACIA",
-    "ref:vatin": "AR30714336718",
-    "website": "https://www.farmaciasdelpueblo.com.ar/"
+    "ref:vatin": "AR33702413309",
+    "website": "https://www.farmaciadelpueblo.com.ar/"
   }
 },
 {
@@ -102040,6 +102046,35 @@
     "check_date": "2026-12-23",
     "healthcare": "pharmacy",
     "name": "Buenos Vientos"
+  }
+},
+{
+  "type": "node",
+  "id": 14524228878,
+  "lat": -40.1262567,
+  "lon": -71.2532824,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacias San Martín"
+  }
+},
+{
+  "type": "node",
+  "id": 14524371119,
+  "lat": -35.3874446,
+  "lon": -64.4685567,
+  "tags": {
+    "addr:city": "Ingeniero Luiggi",
+    "addr:housenumber": "508",
+    "addr:postcode": "L6205",
+    "addr:street": "Tucumán",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Cantelmi",
+    "phone": "+54 233 547-2080"
   }
 },
 {
@@ -122960,6 +122995,23 @@
   }
 },
 {
+  "type": "way",
+  "id": 1597729720,
+  "nodes": [
+    14523563393,
+    14523563394,
+    14523563395,
+    14523563396,
+    14523563393
+  ],
+  "tags": {
+    "amenity": "pharmacy",
+    "building": "yes",
+    "healthcare": "pharmacy",
+    "name": "San Lorenzo"
+  }
+},
+{
   "type": "relation",
   "id": 12582196,
   "members": [
@@ -123378,6 +123430,30 @@
   "id": 14285547147,
   "lat": -53.7732872,
   "lon": -67.7232447
+},
+{
+  "type": "node",
+  "id": 14523563393,
+  "lat": -51.6363479,
+  "lon": -69.2474201
+},
+{
+  "type": "node",
+  "id": 14523563394,
+  "lat": -51.6363433,
+  "lon": -69.2473361
+},
+{
+  "type": "node",
+  "id": 14523563395,
+  "lat": -51.6364522,
+  "lon": -69.2473205
+},
+{
+  "type": "node",
+  "id": 14523563396,
+  "lat": -51.6364569,
+  "lon": -69.2474045
 },
 {
   "type": "node",
