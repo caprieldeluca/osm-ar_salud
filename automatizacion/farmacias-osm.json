@@ -1,9 +1,9 @@
 {
   "version": 0.6,
-  "generator": "Overpass API via overpass-rust v.0.3.7",
+  "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-28T02:39:51Z",
-    "timestamp_areas_base": "2026-12-28T01:55:57Z",
+    "timestamp_osm_base": "2026-12-28T20:36:08Z",
+    "timestamp_areas_base": "2026-12-28T20:02:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -61110,8 +61110,10 @@
   "lon": -64.5552765,
   "tags": {
     "amenity": "pharmacy",
+    "check_date": "2026-12-28",
     "healthcare": "pharmacy",
-    "name": "Villa Strada"
+    "name": "Villa Strada",
+    "panoramax": "4e576eb9-7441-411e-8392-057e87e78644"
   }
 },
 {
@@ -77384,7 +77386,8 @@
     "dispensing": "yes",
     "healthcare": "pharmacy",
     "name": "Santa Mónica",
-    "opening_hours": "Mo-Sa 09:00-13:00,17:00-21:00"
+    "opening_hours": "Mo-Sa 09:00-13:00,17:00-21:00",
+    "panoramax": "ff3b9ecf-5dd9-4c43-9998-d4dec4ff6fc9"
   }
 },
 {
@@ -102078,6 +102081,36 @@
   }
 },
 {
+  "type": "node",
+  "id": 14527521301,
+  "lat": -35.3863471,
+  "lon": -64.4698733,
+  "tags": {
+    "addr:city": "Ingeniero Luiggi",
+    "addr:housenumber": "204",
+    "addr:postcode": "L6205",
+    "addr:street": "Avenida San Martín",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Mallorca",
+    "phone": "+54 233 547-8220"
+  }
+},
+{
+  "type": "node",
+  "id": 14528390712,
+  "lat": -32.0634541,
+  "lon": -64.5496231,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "panoramax": "4da775fd-b1dc-439d-a789-21f1181e301e"
+  }
+},
+{
   "type": "way",
   "id": 114332906,
   "nodes": [
@@ -123012,6 +123045,25 @@
   }
 },
 {
+  "type": "way",
+  "id": 1598127254,
+  "nodes": [
+    5253561180,
+    14528197039,
+    14528197040,
+    5253561181,
+    5253561180
+  ],
+  "tags": {
+    "amenity": "pharmacy",
+    "building": "commercial",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "La Franco"
+  }
+},
+{
   "type": "relation",
   "id": 12582196,
   "members": [
@@ -123505,9 +123557,33 @@
 },
 {
   "type": "node",
+  "id": 5253561180,
+  "lat": -51.6225609,
+  "lon": -69.2600148
+},
+{
+  "type": "node",
+  "id": 5253561181,
+  "lat": -51.6227422,
+  "lon": -69.2602608
+},
+{
+  "type": "node",
+  "id": 14528197039,
+  "lat": -51.6226091,
+  "lon": -69.2599225
+},
+{
+  "type": "node",
+  "id": 14528197040,
+  "lat": -51.6227905,
+  "lon": -69.2601685
+},
+{
+  "type": "node",
   "id": 14515754608,
-  "lat": -51.6253398,
-  "lon": -69.2197888
+  "lat": -51.6253418,
+  "lon": -69.2197944
 },
 {
   "type": "node",
@@ -123524,14 +123600,14 @@
 {
   "type": "node",
   "id": 14515754611,
-  "lat": -51.6251277,
-  "lon": -69.2199035
+  "lat": -51.6251295,
+  "lon": -69.2199044
 },
 {
   "type": "node",
   "id": 14515754612,
-  "lat": -51.6252313,
-  "lon": -69.2200263
+  "lat": -51.6252342,
+  "lon": -69.2200286
 },
 {
   "type": "node",
@@ -152611,6 +152687,16 @@
 },
 {
   "type": "way",
+  "id": 930784738,
+  "nodes": [
+    8630158562,
+    8630158571,
+    8630158563,
+    8630158564
+  ]
+},
+{
+  "type": "way",
   "id": 930784740,
   "nodes": [
     8630158564,
@@ -152619,16 +152705,6 @@
     8630158567,
     8630158561,
     8630158562
-  ]
-},
-{
-  "type": "way",
-  "id": 930784738,
-  "nodes": [
-    8630158562,
-    8630158571,
-    8630158563,
-    8630158564
   ]
 }
 
