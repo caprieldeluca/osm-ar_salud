@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-28T20:36:08Z",
-    "timestamp_areas_base": "2026-12-28T20:02:36Z",
+    "timestamp_osm_base": "2026-12-30T03:15:18Z",
+    "timestamp_areas_base": "2026-12-30T03:15:18Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -10314,14 +10314,15 @@
 {
   "type": "node",
   "id": 2296566193,
-  "lat": -31.4016472,
-  "lon": -64.2232917,
+  "lat": -31.4016639,
+  "lon": -64.2233101,
   "tags": {
     "addr:housenumber": "3239",
     "addr:street": "Avenida Colón",
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
     "name": "Aries",
+    "panoramax": "a6ecd45e-9f16-4463-b193-96917d5a4a48",
     "phone": "+54 351 480 3204"
   }
 },
@@ -10336,6 +10337,7 @@
     "amenity": "pharmacy",
     "healthcare": "pharmacy",
     "name": "Aries II",
+    "panoramax": "236329c9-8d03-4ecb-9ecd-437bd2d1f7e0",
     "phone": "+54 351 487 6044",
     "shop": "kiosk"
   }
@@ -28998,7 +29000,12 @@
   "lat": -31.3932560,
   "lon": -64.2117466,
   "tags": {
-    "amenity": "pharmacy"
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacía Alero",
+    "panoramax": "609a125f-7813-468b-8cc6-8c8fb0952773"
   }
 },
 {
@@ -96855,11 +96862,13 @@
 {
   "type": "node",
   "id": 12742506516,
-  "lat": -31.3975136,
-  "lon": -64.2350683,
+  "lat": -31.3974834,
+  "lon": -64.2350255,
   "tags": {
     "amenity": "pharmacy",
-    "name": "Forbes"
+    "healthcare": "pharmacy",
+    "name": "Forbes",
+    "panoramax": "d3ab2f6f-0aa8-4746-bb0e-ee10494d7b0e"
   }
 },
 {
@@ -102108,6 +102117,75 @@
     "dispensing": "yes",
     "healthcare": "pharmacy",
     "panoramax": "4da775fd-b1dc-439d-a789-21f1181e301e"
+  }
+},
+{
+  "type": "node",
+  "id": 14531348144,
+  "lat": -31.3974336,
+  "lon": -64.2368535,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Suiza de Colón",
+    "panoramax": "6140e063-6bc5-4f56-be55-d560a9d8a2af",
+    "phone": "3512506498"
+  }
+},
+{
+  "type": "node",
+  "id": 14531742184,
+  "lat": -31.4028483,
+  "lon": -64.2196207,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Me. Dicarlo",
+    "panoramax": "9313ba5c-3c80-4d9f-94f5-6653d5fa15c3"
+  }
+},
+{
+  "type": "node",
+  "id": 14531874575,
+  "lat": -31.4027086,
+  "lon": -64.2117926,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacia Olmos",
+    "panoramax": "b82aab6b-89ba-444b-ad54-7013fb21618a",
+    "phone": "4871884"
+  }
+},
+{
+  "type": "node",
+  "id": 14531983072,
+  "lat": -31.3898874,
+  "lon": -64.2150145,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Farmacio Feoli",
+    "panoramax": "1c21c775-e2b4-4c0c-8f29-21fdc590023b"
+  }
+},
+{
+  "type": "node",
+  "id": 14532378995,
+  "lat": -31.3870441,
+  "lon": -64.2179947,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "panoramax": "93587169-8e79-4357-97ec-f0b44f038306"
   }
 },
 {
@@ -120927,6 +121005,31 @@
 },
 {
   "type": "way",
+  "id": 1223226816,
+  "nodes": [
+    11346531984,
+    11346531988,
+    11346531996,
+    11346531989,
+    11346531990,
+    11346531991,
+    11346531985,
+    11346531984
+  ],
+  "tags": {
+    "amenity": "pharmacy",
+    "brand": "Farmacity",
+    "brand:wikidata": "Q5856076",
+    "building": "yes",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacity",
+    "panoramax": "ed866c7a-797c-45a4-9cff-8081a1cca2ab"
+  }
+},
+{
+  "type": "way",
   "id": 1224004313,
   "nodes": [
     11353364661,
@@ -130580,6 +130683,48 @@
   "id": 5377122171,
   "lat": -31.4144606,
   "lon": -64.2258849
+},
+{
+  "type": "node",
+  "id": 11346531984,
+  "lat": -31.3994361,
+  "lon": -64.2304151
+},
+{
+  "type": "node",
+  "id": 11346531985,
+  "lat": -31.3995594,
+  "lon": -64.2304716
+},
+{
+  "type": "node",
+  "id": 11346531988,
+  "lat": -31.3994686,
+  "lon": -64.2303175
+},
+{
+  "type": "node",
+  "id": 11346531989,
+  "lat": -31.3996215,
+  "lon": -64.2303875
+},
+{
+  "type": "node",
+  "id": 11346531990,
+  "lat": -31.3995896,
+  "lon": -64.2304831
+},
+{
+  "type": "node",
+  "id": 11346531991,
+  "lat": -31.3995595,
+  "lon": -64.2304834
+},
+{
+  "type": "node",
+  "id": 11346531996,
+  "lat": -31.3995350,
+  "lon": -64.2303479
 },
 {
   "type": "node",
