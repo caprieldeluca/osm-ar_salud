@@ -2,8 +2,8 @@
   "version": 0.6,
   "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
-    "timestamp_osm_base": "2026-12-30T03:15:18Z",
-    "timestamp_areas_base": "2026-12-30T03:15:18Z",
+    "timestamp_osm_base": "2026-12-31T03:24:17Z",
+    "timestamp_areas_base": "2026-12-31T03:24:17Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -6604,8 +6604,8 @@
 {
   "type": "node",
   "id": 1871798306,
-  "lat": -26.8293959,
-  "lon": -65.2052233,
+  "lat": -26.8294007,
+  "lon": -65.2053152,
   "tags": {
     "addr:city": "San Miguel de Tucumán",
     "addr:housenumber": "565",
@@ -19079,20 +19079,6 @@
 },
 {
   "type": "node",
-  "id": 3142931269,
-  "lat": -23.5757664,
-  "lon": -65.3959799,
-  "tags": {
-    "addr:city": "Tilcara",
-    "addr:country": "AR",
-    "addr:street": "Lavalle",
-    "amenity": "pharmacy",
-    "healthcare": "pharmacy",
-    "name": "Del Sol"
-  }
-},
-{
-  "type": "node",
   "id": 3143952432,
   "lat": -38.7289392,
   "lon": -62.2472664,
@@ -29801,7 +29787,8 @@
     "check_date": "2025-10-04",
     "dispensing": "yes",
     "healthcare": "pharmacy",
-    "name": "Farmacity"
+    "name": "Farmacity",
+    "panoramax": "29e0af4a-1a94-4f0f-8ea9-6b29a224d5a8"
   }
 },
 {
@@ -29811,7 +29798,13 @@
   "lon": -64.2308817,
   "tags": {
     "amenity": "pharmacy",
-    "healthcare": "pharmacy"
+    "brand": "Farmacity",
+    "brand:wikidata": "Q5856076",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacity",
+    "panoramax": "47dfc896-d5c4-465b-af9e-c4a978a1de84"
   }
 },
 {
@@ -35857,6 +35850,7 @@
   "lon": -60.7250337,
   "tags": {
     "amenity": "pharmacy",
+    "check_date": "2026-12-30",
     "dispensing": "yes",
     "healthcare": "pharmacy",
     "name": "Antártida"
@@ -98032,7 +98026,8 @@
     "dispensing": "yes",
     "drive_through": "no",
     "healthcare": "pharmacy",
-    "name": "Pharmacia Mundial"
+    "name": "Pharmacia Mundial",
+    "panoramax": "b8f37ad3-ee49-4425-90ac-398b32feb9ea"
   }
 },
 {
@@ -102131,7 +102126,7 @@
     "healthcare": "pharmacy",
     "name": "Farmacia Suiza de Colón",
     "panoramax": "6140e063-6bc5-4f56-be55-d560a9d8a2af",
-    "phone": "3512506498"
+    "phone": "+54 351 250 6498"
   }
 },
 {
@@ -102186,6 +102181,37 @@
     "drive_through": "no",
     "healthcare": "pharmacy",
     "panoramax": "93587169-8e79-4357-97ec-f0b44f038306"
+  }
+},
+{
+  "type": "node",
+  "id": 14534270567,
+  "lat": -34.4000677,
+  "lon": -58.6552199,
+  "tags": {
+    "addr:housenumber": "8450",
+    "addr:street": "Avenida Agustín M. García",
+    "amenity": "pharmacy",
+    "check_date": "2026-12-30",
+    "healthcare": "pharmacy",
+    "name": "Ipharm Plus",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14534346937,
+  "lat": -31.3693730,
+  "lon": -64.2320676,
+  "tags": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacias Lider",
+    "panoramax": "d8c0b27d-0607-41f1-ad48-8650e26005e4"
   }
 },
 {
@@ -123167,6 +123193,33 @@
   }
 },
 {
+  "type": "way",
+  "id": 1598639302,
+  "nodes": [
+    14533620664,
+    14533620665,
+    14533620662,
+    14533620666,
+    14533620668,
+    14533620667,
+    14533620664
+  ],
+  "tags": {
+    "addr:city": "Ingeniero Luiggi",
+    "addr:housenumber": "17",
+    "addr:postcode": "L6205",
+    "addr:street": "Avenida San Martín",
+    "amenity": "pharmacy",
+    "building": "commercial",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "height": "3",
+    "name": "Farmacia Luiggi",
+    "phone": "+54 230 258-2255"
+  }
+},
+{
   "type": "relation",
   "id": 12582196,
   "members": [
@@ -129189,6 +129242,42 @@
   "id": 8334424611,
   "lat": -35.6596072,
   "lon": -63.7544112
+},
+{
+  "type": "node",
+  "id": 14533620662,
+  "lat": -35.3843468,
+  "lon": -64.4725934
+},
+{
+  "type": "node",
+  "id": 14533620664,
+  "lat": -35.3843936,
+  "lon": -64.4727043
+},
+{
+  "type": "node",
+  "id": 14533620665,
+  "lat": -35.3844143,
+  "lon": -64.4726800
+},
+{
+  "type": "node",
+  "id": 14533620666,
+  "lat": -35.3842728,
+  "lon": -64.4726810
+},
+{
+  "type": "node",
+  "id": 14533620667,
+  "lat": -35.3842912,
+  "lon": -64.4727047
+},
+{
+  "type": "node",
+  "id": 14533620668,
+  "lat": -35.3842820,
+  "lon": -64.4726929
 },
 {
   "type": "node",

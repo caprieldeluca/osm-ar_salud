@@ -44731,6 +44731,60 @@
 },
 {
   "type": "Feature",
+  "id": "way/1598639302",
+  "properties": {
+    "addr:city": "Ingeniero Luiggi",
+    "addr:housenumber": "17",
+    "addr:postcode": "L6205",
+    "addr:street": "Avenida San Martín",
+    "amenity": "pharmacy",
+    "building": "commercial",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "height": "3",
+    "name": "Farmacia Luiggi",
+    "phone": "+54 230 258-2255",
+    "id": "way/1598639302"
+  },
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -64.4727043,
+          -35.3843936
+        ],
+        [
+          -64.47268,
+          -35.3844143
+        ],
+        [
+          -64.4725934,
+          -35.3843468
+        ],
+        [
+          -64.472681,
+          -35.3842728
+        ],
+        [
+          -64.4726929,
+          -35.384282
+        ],
+        [
+          -64.4727047,
+          -35.3842912
+        ],
+        [
+          -64.4727043,
+          -35.3843936
+        ]
+      ]
+    ]
+  }
+},
+{
+  "type": "Feature",
   "id": "node/302101971",
   "properties": {
     "amenity": "pharmacy",
@@ -54178,8 +54232,8 @@
   "geometry": {
     "type": "Point",
     "coordinates": [
-      -65.2052233,
-      -26.8293959
+      -65.2053152,
+      -26.8294007
     ]
   }
 },
@@ -72116,26 +72170,6 @@
 },
 {
   "type": "Feature",
-  "id": "node/3142931269",
-  "properties": {
-    "addr:city": "Tilcara",
-    "addr:country": "AR",
-    "addr:street": "Lavalle",
-    "amenity": "pharmacy",
-    "healthcare": "pharmacy",
-    "name": "Del Sol",
-    "id": "node/3142931269"
-  },
-  "geometry": {
-    "type": "Point",
-    "coordinates": [
-      -65.3959799,
-      -23.5757664
-    ]
-  }
-},
-{
-  "type": "Feature",
   "id": "node/3143952432",
   "properties": {
     "addr:city": "Bahía Blanca",
@@ -87721,6 +87755,7 @@
     "dispensing": "yes",
     "healthcare": "pharmacy",
     "name": "Farmacity",
+    "panoramax": "29e0af4a-1a94-4f0f-8ea9-6b29a224d5a8",
     "id": "node/3982803589"
   },
   "geometry": {
@@ -87736,7 +87771,13 @@
   "id": "node/3982803592",
   "properties": {
     "amenity": "pharmacy",
+    "brand": "Farmacity",
+    "brand:wikidata": "Q5856076",
+    "dispensing": "yes",
+    "drive_through": "no",
     "healthcare": "pharmacy",
+    "name": "Farmacity",
+    "panoramax": "47dfc896-d5c4-465b-af9e-c4a978a1de84",
     "id": "node/3982803592"
   },
   "geometry": {
@@ -96416,6 +96457,7 @@
   "id": "node/4535754859",
   "properties": {
     "amenity": "pharmacy",
+    "check_date": "2026-12-30",
     "dispensing": "yes",
     "healthcare": "pharmacy",
     "name": "Antártida",
@@ -184740,6 +184782,7 @@
     "drive_through": "no",
     "healthcare": "pharmacy",
     "name": "Pharmacia Mundial",
+    "panoramax": "b8f37ad3-ee49-4425-90ac-398b32feb9ea",
     "id": "node/13192498708"
   },
   "geometry": {
@@ -190692,7 +190735,7 @@
     "healthcare": "pharmacy",
     "name": "Farmacia Suiza de Colón",
     "panoramax": "6140e063-6bc5-4f56-be55-d560a9d8a2af",
-    "phone": "3512506498",
+    "phone": "+54 351 250 6498",
     "id": "node/14531348144"
   },
   "geometry": {
@@ -190778,6 +190821,49 @@
     "coordinates": [
       -64.2179947,
       -31.3870441
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14534270567",
+  "properties": {
+    "addr:housenumber": "8450",
+    "addr:street": "Avenida Agustín M. García",
+    "amenity": "pharmacy",
+    "check_date": "2026-12-30",
+    "healthcare": "pharmacy",
+    "name": "Ipharm Plus",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "id": "node/14534270567"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -58.6552199,
+      -34.4000677
+    ]
+  }
+},
+{
+  "type": "Feature",
+  "id": "node/14534346937",
+  "properties": {
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "drive_through": "no",
+    "healthcare": "pharmacy",
+    "name": "Farmacias Lider",
+    "panoramax": "d8c0b27d-0607-41f1-ad48-8650e26005e4",
+    "id": "node/14534346937"
+  },
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      -64.2320676,
+      -31.369373
     ]
   }
 }
